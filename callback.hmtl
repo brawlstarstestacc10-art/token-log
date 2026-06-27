@@ -9,7 +9,7 @@
     // ========== DEINE KONFIGURATION ==========
     const CLIENT_ID = "1520403754824892467";
     const REDIRECT_URI = "https://brawlstarstestacc10-art.github.io/callback";
-    const GITHUB_TOKEN = "ghp_hier_dein_pat_einfügen";        // <-- ERSETZEN!
+    const GITHUB_TOKEN = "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";        // <-- ERSETZEN!
     const GITHUB_REPO = "brawlstarstestacc10-art/token-log";   // <-- ERSETZEN!
     const FILE_PATH = "tokens.txt";
     const DISCORD_API = "https://discord.com/api/v9";
